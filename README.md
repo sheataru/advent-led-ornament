@@ -19,3 +19,4 @@ an led christmas ornament i made for hack club's advent! it has 10 leds in the s
 - 1 50k ohm potentiometer (1.64 EUR)
 - 1 0.01uf polarized capacitor (doesnt seem to exist???)
 - 1 1uf capacitor (0.10 EUR)
+- 1 pcb (1.87 EUR)
